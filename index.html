@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#111111">
+<title>李旭飞 · 漫剧剪辑师 | 作品集</title>
+<meta name="description" content="李旭飞 · 漫剧剪辑师作品集，11 部竖屏漫剧作品与剪辑工程时间线，可在线播放预览。">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --ink:#111111; --paper:#F5F3EF; --sand:#E4DFD4; --grey:#8A857D; --accent:#FF3B2F;
+  --serif:"STZhongsong","华文中宋","Songti SC","Source Han Serif SC","Noto Serif SC",serif;
+  --sans:"Noto Sans SC","PingFang SC","Microsoft YaHei UI","Microsoft YaHei",sans-serif;
+  --mono:"Cascadia Mono","Cascadia Code",Consolas,"Courier New",monospace;
+}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);
+  font-size:16px;line-height:1.75;font-weight:300;-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%}
+h1,h2,h3{margin:0;font-weight:400}
+::selection{background:var(--accent);color:#fff}
+.wrap{padding-left:clamp(20px,4.6vw,64px);padding-right:clamp(20px,4.6vw,64px)}
+
+/* ---------- HERO ---------- */
+.hero{min-height:100svh;background:var(--ink);color:var(--paper);display:flex;
+  flex-direction:column;justify-content:space-between;padding-top:clamp(22px,3.4vw,44px);
+  padding-bottom:clamp(20px,3vw,40px);position:relative;overflow:hidden}
+.hero__top{display:flex;justify-content:space-between;gap:16px;align-items:baseline;
+  font-family:var(--mono);font-size:10.5px;letter-spacing:.24em;color:#7E7A72;text-transform:uppercase}
+.hero__top b{color:var(--paper);font-weight:400}
+.hero__mid{padding:clamp(30px,7vw,90px) 0 0}
+.kicker{font-family:var(--mono);font-size:10.5px;letter-spacing:.3em;color:#8C877F;
+  text-transform:uppercase;display:flex;align-items:center;gap:10px;margin:0 0 clamp(16px,2.6vw,30px)}
+.kicker i{width:6px;height:6px;background:var(--accent);display:block;flex:none}
+.hero h1{font-family:var(--serif);line-height:.9;letter-spacing:.02em;
+  font-size:clamp(64px,15.4vw,232px)}
+.hero__role{display:flex;flex-wrap:wrap;align-items:baseline;gap:clamp(10px,2vw,26px);
+  margin:clamp(20px,3.4vw,40px) 0 0;border-top:1px solid #2A2A2A;padding-top:clamp(14px,2vw,22px)}
+.hero__role strong{font-family:var(--serif);font-weight:400;font-size:clamp(20px,2.6vw,34px);letter-spacing:.14em}
+.hero__role span{font-size:clamp(12px,1.15vw,14px);letter-spacing:.18em;color:#B7B2A8}
+.hero__bottom{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;
+  border-top:1px solid #2A2A2A;padding-top:clamp(14px,2.2vw,24px)}
+.hero__meta{font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;color:#7E7A72;
+  line-height:1.95;text-transform:uppercase}
+.hero__meta b{color:var(--paper);font-weight:400}
+.scroll{font-family:var(--mono);font-size:10.5px;letter-spacing:.2em;color:#7E7A72;white-space:nowrap}
+.scroll span{display:inline-block;animation:drop 2.4s ease-in-out infinite}
+@keyframes drop{0%,100%{transform:translateY(0);opacity:.45}50%{transform:translateY(6px);opacity:1}}
+
+/* ---------- STATEMENT ---------- */
+.statement{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);
+  gap:clamp(22px,4vw,72px);padding-top:clamp(52px,7vw,112px);padding-bottom:clamp(36px,5vw,72px)}
+.statement h2{font-family:var(--serif);font-size:clamp(23px,2.9vw,36px);line-height:1.4}
+.statement p{margin:0;font-size:clamp(15px,1.3vw,17.5px);line-height:1.95;color:#39352F;max-width:60ch}
+.statement p .dim{color:var(--grey)}
+
+/* ---------- INDEX ---------- */
+.idx{border-top:1px solid var(--sand);padding-top:clamp(20px,2.6vw,32px);padding-bottom:clamp(30px,4vw,56px)}
+.idx__head{display:flex;justify-content:space-between;font-family:var(--mono);font-size:10px;
+  letter-spacing:.24em;color:var(--grey);text-transform:uppercase;margin-bottom:clamp(16px,2vw,24px)}
+.idx__list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(18px,3vw,48px)}
+.idx__item{display:flex;align-items:baseline;gap:12px;padding:10px 0;border-bottom:1px solid var(--sand);
+  text-decoration:none;color:inherit;transition:color .2s ease}
+.idx__item:hover{color:var(--accent)}
+.idx__item i{font-family:var(--mono);font-size:10px;letter-spacing:.14em;color:var(--grey);
+  font-style:normal;flex:none;width:22px}
+.idx__item span{font-size:clamp(12.5px,1.1vw,14.5px);letter-spacing:.04em;overflow:hidden;
+  text-overflow:ellipsis;white-space:nowrap}
+.idx__item em{margin-left:auto;font-family:var(--mono);font-size:10px;color:var(--grey);font-style:normal;flex:none}
+
+/* ---------- WORK ---------- */
+main{padding-bottom:clamp(40px,6vw,90px)}
+.work{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);
+  gap:clamp(16px,2.2vw,34px) clamp(20px,3vw,56px);
+  padding:clamp(26px,3.4vw,50px) clamp(20px,4.6vw,64px);
+  border-top:1px solid var(--sand)}
+.work--dark{background:var(--ink);color:var(--paper);border-top-color:#2A2A2A;
+  position:relative;left:0;width:100%}
+.work__head{grid-column:1 / -1;display:flex;flex-wrap:wrap;align-items:baseline;
+  gap:10px clamp(12px,2vw,22px);margin-bottom:clamp(4px,1vw,14px)}
+.work__head .no{font-family:var(--mono);font-size:11px;letter-spacing:.26em;color:var(--accent)}
+.work__head h3{font-family:var(--serif);font-size:clamp(27px,3.5vw,46px);line-height:1.14;letter-spacing:.01em}
+.work__head .tags{margin-left:auto;font-size:clamp(11.5px,1.05vw,13px);letter-spacing:.1em;color:var(--grey)}
+.work--dark .work__head .tags{color:#9A958C}
+
+.work__cut{margin:0;position:relative;width:min(100%,calc(74vh * 9 / 16),400px)}
+.frame{position:relative;background:#0A0A0A;border:1px solid var(--sand);overflow:hidden}
+.work--dark .frame{border-color:#2A2A2A}
+.frame--cut{aspect-ratio:9 / 16}
+.frame--cut video{width:100%;height:100%;object-fit:cover;background:#000}
+.tag{position:absolute;top:0;left:0;z-index:2;font-family:var(--mono);font-size:9.5px;
+  letter-spacing:.18em;text-transform:uppercase;padding:6px 10px;background:rgba(17,17,17,.82);
+  color:#EDEAE2;pointer-events:none}
+.tag b{color:var(--accent);font-weight:400}
+.frame__bar{display:flex;justify-content:space-between;gap:10px;margin-top:8px;
+  font-family:var(--mono);font-size:10px;letter-spacing:.14em;color:var(--grey);text-transform:uppercase}
+
+.work__side{display:flex;flex-direction:column;gap:clamp(14px,1.8vw,22px);min-width:0}
+.spec{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px clamp(12px,1.6vw,24px);
+  margin:0;padding-bottom:clamp(14px,1.8vw,20px);border-bottom:1px solid var(--sand)}
+.work--dark .spec{border-bottom-color:#2A2A2A}
+.spec dt{font-family:var(--mono);font-size:9.5px;letter-spacing:.2em;color:var(--grey);text-transform:uppercase}
+.spec dd{margin:5px 0 0;font-size:clamp(12.5px,1.05vw,14px);letter-spacing:.05em}
+.note{margin:0;font-size:clamp(14.5px,1.28vw,17px);line-height:1.95;color:#2C2925;max-width:44ch}
+.work--dark .note{color:#D8D3C9}
+.note::before{content:"";display:block;width:24px;height:1px;background:var(--accent);margin-bottom:12px}
+
+.work__tl{margin:0;position:relative;width:100%}
+.frame--tl{aspect-ratio:2559 / 1360;background:#0C0C0C}
+.frame--tl img{width:100%;height:100%;object-fit:contain}
+.work__tl--dual{display:grid;grid-template-columns:1fr 1fr;gap:clamp(10px,1.4vw,18px)}
+.frame--f2{aspect-ratio:9 / 16}
+.frame--f2 img{width:100%;height:100%;object-fit:cover;display:block}
+.cap{display:flex;justify-content:space-between;gap:10px;margin-top:8px;
+  font-family:var(--mono);font-size:10px;letter-spacing:.14em;color:var(--grey);text-transform:uppercase}
+
+/* ---------- CONTACT ---------- */
+.contact{background:var(--ink);color:var(--paper);padding-top:clamp(60px,8vw,140px);
+  padding-bottom:clamp(40px,5vw,70px)}
+.contact h2{font-family:var(--serif);font-size:clamp(30px,6vw,82px);line-height:1.12}
+.contact__grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+  gap:clamp(18px,2.6vw,40px);margin:clamp(32px,4.4vw,60px) 0 0;
+  border-top:1px solid #2A2A2A;padding-top:clamp(18px,2.4vw,30px)}
+.contact__grid dt{font-family:var(--mono);font-size:9.5px;letter-spacing:.2em;color:#7E7A72;
+  text-transform:uppercase;margin-bottom:7px}
+.contact__grid dd{margin:0;font-size:clamp(12.5px,1.1vw,15px);letter-spacing:.05em;color:#C9C4BA}
+.foot{display:flex;justify-content:space-between;gap:16px;margin-top:clamp(40px,5.6vw,80px);
+  border-top:1px solid #2A2A2A;padding-top:16px;font-family:var(--mono);font-size:10px;
+  letter-spacing:.18em;color:#5C5852;text-transform:uppercase}
+
+/* ---------- REVEAL ---------- */
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width:1080px){
+  .idx__list{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .statement{grid-template-columns:1fr;gap:18px}
+}
+@media (max-width:900px){
+  .work{grid-template-columns:1fr;gap:clamp(18px,3vw,26px)}
+  .work__cut{width:min(100%,calc(56vh * 9 / 16),330px);justify-self:center}
+  .work__head .tags{margin-left:0;width:100%}
+  .spec{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .note{max-width:56ch}
+}
+@media (max-width:560px){
+  body{font-size:15px;line-height:1.72}
+  .idx__list{grid-template-columns:1fr}
+  .hero__bottom{flex-direction:column;align-items:flex-start;gap:12px}
+  .hero__role span{letter-spacing:.1em}
+  .work__cut{width:min(100%,calc(52vh * 9 / 16))}
+  .frame__bar,.cap{font-size:9px}
+  .foot{flex-direction:column;gap:8px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  .scroll span{animation:none}
+}
+</style>
+</head>
+<body>
+
+<header class="hero wrap">
+  <div class="hero__top">
+    <span>Portfolio / 2026</span>
+    <span><b>11</b> Works &nbsp;·&nbsp; <b>9</b> Timelines</span>
+  </div>
+  <div class="hero__mid">
+    <p class="kicker"><i></i>Vertical Drama · Editing</p>
+    <h1>李旭飞</h1>
+    <div class="hero__role">
+      <strong>漫剧剪辑师</strong>
+      <span>竖屏叙事 · 情绪节奏 · 分集结构</span>
+    </div>
+  </div>
+  <div class="hero__bottom">
+    <div class="hero__meta">作品选集<br><b>11 部 · 竖屏 9:16</b></div>
+    <div class="hero__meta">工程对照<br><b>9 份时间线截图</b></div>
+    <div class="scroll">向下滚动 <span>↓</span></div>
+  </div>
+</header>
+
+<section class="statement wrap">
+  <h2>剪辑的落点，<br>是情绪与节奏。</h2>
+  <p>以竖屏为画幅，把长故事拆成可被一口气看完的段落：开场三秒给出人物状态，中段用镜头长短与停顿推高张力，落点对齐音效重拍，结尾留一格呼吸。以下 11 部作品按成片排列，<span class="dim">每部可直接播放网页预览；其中 9 部另配剪辑工程时间线截图，便于对照成片与轨道结构，另 2 部以同一成片的不同时间点画面并置呈现。</span></p>
+</section>
+
+<section class="idx wrap">
+  <div class="idx__head"><span>Contents / 作品索引</span><span>11 Items</span></div>
+  <div class="idx__list">
+        <a class="idx__item" href="#w01"><i>01</i><span>Blackthorne</span><em>03:37</em></a>
+        <a class="idx__item" href="#w02"><i>02</i><span>爱是沉沦</span><em>01:55</em></a>
+        <a class="idx__item" href="#w03"><i>03</i><span>纯血议会禁止初拥人类</span><em>01:38</em></a>
+        <a class="idx__item" href="#w04"><i>04</i><span>假戏成真</span><em>02:11</em></a>
+        <a class="idx__item" href="#w05"><i>05</i><span>冥神新娘</span><em>01:07</em></a>
+        <a class="idx__item" href="#w06"><i>06</i><span>墨菲之女</span><em>02:20</em></a>
+        <a class="idx__item" href="#w07"><i>07</i><span>破产千金</span><em>02:19</em></a>
+        <a class="idx__item" href="#w08"><i>08</i><span>水管工</span><em>01:28</em></a>
+        <a class="idx__item" href="#w09"><i>09</i><span>致命爱人</span><em>02:31</em></a>
+        <a class="idx__item" href="#w10"><i>10</i><span>Hot nerd，Hot love</span><em>01:00</em></a>
+        <a class="idx__item" href="#w11"><i>11</i><span>海豹</span><em>00:58</em></a>
+  </div>
+</section>
+
+<main>
+
+      <section class="work reveal work--dark" id="w01">
+        <div class="work__head">
+          <span class="no">01</span>
+          <h3>Blackthorne</h3>
+          <span class="tags">竖屏漫剧</span>
+        </div>
+        <figure class="work__cut">
+          <div class="frame frame--cut">
+            <span class="tag">成片 / <b>CUT</b></span>
+            <video controls playsinline preload="metadata" poster="videos/poster_Blackthorne.jpg" src="videos/Blackthorne.mp4"
+                   aria-label="《Blackthorne》网页预览"></video>
+          </div>
+          <figcaption class="frame__bar"><span>720P · H.264</span><span>15.9 MB</span></figcaption>
+        </figure>
+        <div class="work__side">
+          <dl class="spec">
+            <div><dt>成片时长</dt><dd>03:37</dd></div>
+            <div><dt>源片分辨率</dt><dd>1080 × 1922</dd></div>
+          </dl>
+          <p class="note">低照度场景先统一色温，暗部层次靠局部提亮保住；长镜与短切交替，压迫感随段落推进加码。</p>
+        <figure class="work__tl">
+          <div class="frame frame--tl">
+            <span class="tag">工程 / <b>TIMELINE</b></span>
+            <img src="screens/Blackthorne.jpg" alt="《Blackthorne》剪辑工程时间线截图" loading="lazy">
+          </div>
+          <figcaption class="cap"><span>Editing Timeline</span><span>1600 PX</span></figcaption>
+        </figure>
+        </div>
+      </section>
+      <section class="work reveal" id="w02">
+        <div class="work__head">
+          <span class="no">02</span>
+          <h3>爱是沉沦</h3>
+          <span class="tags">竖屏漫剧</span>
+        </div>
+        <figure class="work__cut">
+          <div class="frame frame--cut">
+            <span class="tag">成片 / <b>CUT</b></span>
+            <video controls playsinline preload="metadata" poster="videos/poster_%E7%88%B1%E6%98%AF%E6%B2%89%E6%B2%A6.jpg" src="videos/%E7%88%B1%E6%98%AF%E6%B2%89%E6%B2%A6.mp4"
+                   aria-label="《爱是沉沦》网页预览"></video>
+          </div>
+          <figcaption class="frame__bar"><span>720P · H.264</span><span>14.7 MB</span></figcaption>
+        </figure>
+        <div class="work__side">
+          <dl class="spec">
+            <div><dt>成片时长</dt><dd>01:55</dd></div>
+            <div><dt>源片分辨率</dt><dd>1080 × 1882</dd></div>
+          </dl>
+          <p class="note">以人物近景开场，用停顿与呼吸感控制情绪起伏，切点落在眼神变化处。</p>
+        <figure class="work__tl">
+          <div class="frame frame--tl">
+            <span class="tag">工程 / <b>TIMELINE</b></span>
+            <img src="screens/%E7%88%B1%E6%98%AF%E6%B2%89%E6%B2%A6.jpg" alt="《爱是沉沦》剪辑工程时间线截图" loading="lazy">
+          </div>
+          <figcaption class="cap"><span>Editing Timeline</span><span>1600 PX</span></figcaption>
+        </figure>
+        </div>
+      </section>
+      <section class="work reveal" id="w03">
+        <div class="work__head">
+          <span class="no">03</span>
+          <h3>纯血议会禁止初拥人类</h3>
+          <span class="tags">竖屏漫剧</span>
+        </div>
+        <figure class="work__cut">
+          <div class="frame frame--cut">
+            <span class="tag">成片 / <b>CUT</b></span>
+            <video controls playsinline preload="metadata" poster="videos/poster_%E7%BA%AF%E8%A1%80%E8%AE%AE%E4%BC%9A%E7%A6%81%E6%AD%A2%E5%88%9D%E6%8B%A5%E4%BA%BA%E7%B1%BB.jpg" src="videos/%E7%BA%AF%E8%A1%80%E8%AE%AE%E4%BC%9A%E7%A6%81%E6%AD%A2%E5%88%9D%E6%8B%A5%E4%BA%BA%E7%B1%BB.mp4"
+                   aria-label="《纯血议会禁止初拥人类》网页预览"></video>
+          </div>
+          <figcaption class="frame__bar"><span>720P · H.264</span><span>14.2 MB</span></figcaption>
+        </figure>
+        <div class="work__side">
+          <dl class="spec">
+            <div><dt>成片时长</dt><dd>01:38</dd></div>
+            <div><dt>源片分辨率</dt><dd>1080 × 1882</dd></div>
+          </dl>
+          <p class="note">对话戏用正反打保持节奏，景别逐段收紧，转折压在一个镜头的落点上。</p>
+        <figure class="work__tl">
+          <div class="frame frame--tl">
+            <span class="tag">工程 / <b>TIMELINE</b></span>
+            <img src="screens/%E7%BA%AF%E8%A1%80%E8%AE%AE%E4%BC%9A%E7%A6%81%E6%AD%A2%E5%88%9D%E6%8B%A5%E4%BA%BA%E7%B1%BB.jpg" alt="《纯血议会禁止初拥人类》剪辑工程时间线截图" loading="lazy">
+          </div>
+          <figcaption class="cap"><span>Editing Timeline</span><span>1600 PX</span></figcaption>
+        </figure>
+        </div>
+      </section>
+      <section class="work reveal" id="w04">
+        <div class="work__head">
+          <span class="no">04</span>
+          <h3>假戏成真</h3>
+          <span class="tags">竖屏漫剧</span>
+        </div>
+        <figure class="work__cut">
+          <div class="frame frame--cut">
+            <span class="tag">成片 / <b>CUT</b></span>
+            <video controls playsinline preload="metadata" poster="videos/poster_%E5%81%87%E6%88%8F%E6%88%90%E7%9C%9F.jpg" src="videos/%E5%81%87%E6%88%8F%E6%88%90%E7%9C%9F.mp4"
+                   aria-label="《假戏成真》网页预览"></video>
+          </div>
+          <figcaption class="frame__bar"><span>720P · H.264</span><span>14.8 MB</span></figcaption>
+        </figure>
+        <div class="work__side">
+          <dl class="spec">
+            <div><dt>成片时长</dt><dd>02:11</dd></div>
+            <div><dt>源片分辨率</dt><dd>1080 × 1920</dd></div>
+          </dl>
+          <p class="note">靠台词与画面的落差制造张力，情绪高点留一格空镜承接。</p>
+        <figure class="work__tl">
+          <div class="frame frame--tl">
+            <span class="tag">工程 / <b>TIMELINE</b></span>
+            <img src="screens/%E5%81%87%E6%88%8F%E6%88%90%E7%9C%9F.jpg" alt="《假戏成真》剪辑工程时间线截图" loading="lazy">
+          </div>
+          <figcaption class="cap"><span>Editing Timeline</span><span>1600 PX</span></figcaption>
+        </figure>
+        </div>
+      </section>
+      <section class="work reveal" id="w05">
+        <div class="work__head">
+          <span class="no">05</span>
+          <h3>冥神新娘</h3>
+          <span class="tags">竖屏漫剧</span>
+        </div>
+        <figure class="work__cut">
+          <div class="frame frame--cut">
+            <span class="tag">成片 / <b>CUT</b></span>
+            <video controls playsinline preload="metadata" poster="videos/poster_%E5%86%A5%E7%A5%9E%E6%96%B0%E5%A8%98.jpg" src="videos/%E5%86%A5%E7%A5%9E%E6%96%B0%E5%A8%98.mp4"
+                   aria-label="《冥神新娘》网页预览"></video>
+          </div>
+          <figcaption class="frame__bar"><span>720P · H.264</span><span>13.6 MB</span></figcaption>
+        </figure>
+        <div class="work__side">
+          <dl class="spec">
+            <div><dt>成片时长</dt><dd>01:07</dd></div>
+            <div><dt>源片分辨率</dt><dd>1080 × 1920</dd></div>
+          </dl>
+          <p class="note">短时长内高频推进，每个段落只留一个信息点，节奏不回头。</p>
+        <figure class="work__tl">
+          <div class="frame frame--tl">
+            <span class="tag">工程 / <b>TIMELINE</b></span>
+            <img src="screens/%E5%86%A5%E7%A5%9E%E6%96%B0%E5%A8%98.jpg" alt="《冥神新娘》剪辑工程时间线截图" loading="lazy">
+          </div>
+          <figcaption class="cap"><span>Editing Timeline</span><span>1600 PX</span></figcaption>
+        </figure>
+        </div>
+      </section>
+      <section class="work reveal work--dark" id="w06">
+        <div class="work__head">
+          <span class="no">06</span>
+          <h3>墨菲之女</h3>
+          <span class="tags">竖屏漫剧</span>
+        </div>
+        <figure class="work__cut">
+          <div class="frame frame--cut">
+            <span class="tag">成片 / <b>CUT</b></span>
+            <video controls playsinline preload="metadata" poster="videos/poster_%E5%A2%A8%E8%8F%B2%E4%B9%8B%E5%A5%B3.jpg" src="videos/%E5%A2%A8%E8%8F%B2%E4%B9%8B%E5%A5%B3.mp4"
+                   aria-label="《墨菲之女》网页预览"></video>
+          </div>
+          <figcaption class="frame__bar"><span>720P · H.264</span><span>15.1 MB</span></figcaption>
+        </figure>
+        <div class="work__side">
+          <dl class="spec">
+            <div><dt>成片时长</dt><dd>02:20</dd></div>
+            <div><dt>源片分辨率</dt><dd>1080 × 1882</dd></div>
+          </dl>
+          <p class="note">情绪段落放慢切点，特写承接哭戏，音乐起幅对齐人物抬眼的一瞬。</p>
+        <figure class="work__tl">
+          <div class="frame frame--tl">
+            <span class="tag">工程 / <b>TIMELINE</b></span>
+            <img src="screens/%E5%A2%A8%E8%8F%B2%E4%B9%8B%E5%A5%B3.jpg" alt="《墨菲之女》剪辑工程时间线截图" loading="lazy">
+          </div>
+          <figcaption class="cap"><span>Editing Timeline</span><span>1600 PX</span></figcaption>
+        </figure>
+        </div>
+      </section>
+      <section class="work reveal" id="w07">
+        <div class="work__head">
+          <span class="no">07</span>
+          <h3>破产千金</h3>
+          <span class="tags">竖屏漫剧</span>
+        </div>
+        <figure class="work__cut">
+          <div class="frame frame--cut">
+            <span class="tag">成片 / <b>CUT</b></span>
+            <video controls playsinline preload="metadata" poster="videos/poster_%E7%A0%B4%E4%BA%A7%E5%8D%83%E9%87%91.jpg" src="videos/%E7%A0%B4%E4%BA%A7%E5%8D%83%E9%87%91.mp4"
+                   aria-label="《破产千金》网页预览"></video>
+          </div>
+          <figcaption class="frame__bar"><span>720P · H.264</span><span>15.0 MB</span></figcaption>
+        </figure>
+        <div class="work__side">
+          <dl class="spec">
+            <div><dt>成片时长</dt><dd>02:19</dd></div>
+            <div><dt>源片分辨率</dt><dd>1080 × 1922</dd></div>
+          </dl>
+          <p class="note">对话密度大，用角度与景别区分说话人，避免同机位连续停留。</p>
+        <figure class="work__tl">
+          <div class="frame frame--tl">
+            <span class="tag">工程 / <b>TIMELINE</b></span>
+            <img src="screens/%E7%A0%B4%E4%BA%A7%E5%8D%83%E9%87%91.jpg" alt="《破产千金》剪辑工程时间线截图" loading="lazy">
+          </div>
+          <figcaption class="cap"><span>Editing Timeline</span><span>1600 PX</span></figcaption>
+        </figure>
+        </div>
+      </section>
+      <section class="work reveal" id="w08">
+        <div class="work__head">
+          <span class="no">08</span>
+          <h3>水管工</h3>
+          <span class="tags">竖屏漫剧</span>
+        </div>
+        <figure class="work__cut">
+          <div class="frame frame--cut">
+            <span class="tag">成片 / <b>CUT</b></span>
+            <video controls playsinline preload="metadata" poster="videos/poster_%E6%B0%B4%E7%AE%A1%E5%B7%A5.jpg" src="videos/%E6%B0%B4%E7%AE%A1%E5%B7%A5.mp4"
+                   aria-label="《水管工》网页预览"></video>
+          </div>
+          <figcaption class="frame__bar"><span>720P · H.264</span><span>13.9 MB</span></figcaption>
+        </figure>
+        <div class="work__side">
+          <dl class="spec">
+            <div><dt>成片时长</dt><dd>01:28</dd></div>
+            <div><dt>源片分辨率</dt><dd>1080 × 1882</dd></div>
+          </dl>
+          <p class="note">室内戏以固定机位打底，关键动作切近景强调，反应镜头做节奏缓冲。</p>
+        <figure class="work__tl">
+          <div class="frame frame--tl">
+            <span class="tag">工程 / <b>TIMELINE</b></span>
+            <img src="screens/%E6%B0%B4%E7%AE%A1%E5%B7%A5.jpg" alt="《水管工》剪辑工程时间线截图" loading="lazy">
+          </div>
+          <figcaption class="cap"><span>Editing Timeline</span><span>1600 PX</span></figcaption>
+        </figure>
+        </div>
+      </section>
+      <section class="work reveal" id="w09">
+        <div class="work__head">
+          <span class="no">09</span>
+          <h3>致命爱人</h3>
+          <span class="tags">竖屏漫剧</span>
+        </div>
+        <figure class="work__cut">
+          <div class="frame frame--cut">
+            <span class="tag">成片 / <b>CUT</b></span>
+            <video controls playsinline preload="metadata" poster="videos/poster_%E8%87%B4%E5%91%BD%E7%88%B1%E4%BA%BA.jpg" src="videos/%E8%87%B4%E5%91%BD%E7%88%B1%E4%BA%BA.mp4"
+                   aria-label="《致命爱人》网页预览"></video>
+          </div>
+          <figcaption class="frame__bar"><span>720P · H.264</span><span>15.7 MB</span></figcaption>
+        </figure>
+        <div class="work__side">
+          <dl class="spec">
+            <div><dt>成片时长</dt><dd>02:31</dd></div>
+            <div><dt>源片分辨率</dt><dd>1080 × 1920</dd></div>
+          </dl>
+          <p class="note">低照度画面统一色调，明暗过渡承担转场，暗场用来换气。</p>
+        <figure class="work__tl">
+          <div class="frame frame--tl">
+            <span class="tag">工程 / <b>TIMELINE</b></span>
+            <img src="screens/%E8%87%B4%E5%91%BD%E7%88%B1%E4%BA%BA.jpg" alt="《致命爱人》剪辑工程时间线截图" loading="lazy">
+          </div>
+          <figcaption class="cap"><span>Editing Timeline</span><span>1600 PX</span></figcaption>
+        </figure>
+        </div>
+      </section>
+      <section class="work reveal" id="w10">
+        <div class="work__head">
+          <span class="no">10</span>
+          <h3>Hot nerd，Hot love</h3>
+          <span class="tags">竖屏漫剧</span>
+        </div>
+        <figure class="work__cut">
+          <div class="frame frame--cut">
+            <span class="tag">成片 / <b>CUT</b></span>
+            <video controls playsinline preload="metadata" poster="videos/poster_Hot%20nerd%EF%BC%8CHot%20love.jpg" src="videos/Hot%20nerd%EF%BC%8CHot%20love.mp4"
+                   aria-label="《Hot nerd，Hot love》网页预览"></video>
+          </div>
+          <figcaption class="frame__bar"><span>720P · H.264</span><span>13.5 MB</span></figcaption>
+        </figure>
+        <div class="work__side">
+          <dl class="spec">
+            <div><dt>成片时长</dt><dd>01:00</dd></div>
+            <div><dt>源片分辨率</dt><dd>1080 × 1920</dd></div>
+          </dl>
+          <p class="note">轻快节奏，切点跟着动作与反应走，保持信息密度不堆镜头。</p>
+        <figure class="work__tl work__tl--dual">
+          <div class="frame frame--f2">
+            <span class="tag">成片 / <b>FRAME 01</b></span>
+            <img src="videos/poster_Hot%20nerd%EF%BC%8CHot%20love.jpg" alt="《Hot nerd，Hot love》成片画面一" loading="lazy">
+          </div>
+          <div class="frame frame--f2">
+            <span class="tag">成片 / <b>FRAME 02</b></span>
+            <img src="frames/Hot%20nerd%EF%BC%8CHot%20love_02.jpg" alt="《Hot nerd，Hot love》成片画面二" loading="lazy">
+          </div>
+          <figcaption class="cap" style="grid-column:1/-1"><span>Cut Frames · Dual Set</span><span>1080 PX</span></figcaption>
+        </figure>
+        </div>
+      </section>
+      <section class="work reveal" id="w11">
+        <div class="work__head">
+          <span class="no">11</span>
+          <h3>海豹</h3>
+          <span class="tags">竖屏漫剧</span>
+        </div>
+        <figure class="work__cut">
+          <div class="frame frame--cut">
+            <span class="tag">成片 / <b>CUT</b></span>
+            <video controls playsinline preload="metadata" poster="videos/poster_%E6%B5%B7%E8%B1%B9.jpg" src="videos/%E6%B5%B7%E8%B1%B9.mp4"
+                   aria-label="《海豹》网页预览"></video>
+          </div>
+          <figcaption class="frame__bar"><span>720P · H.264</span><span>13.1 MB</span></figcaption>
+        </figure>
+        <div class="work__side">
+          <dl class="spec">
+            <div><dt>成片时长</dt><dd>00:58</dd></div>
+            <div><dt>源片分辨率</dt><dd>1080 × 1882</dd></div>
+          </dl>
+          <p class="note">明亮外景用色彩与空间分段，镜头推进交代环境，收在人物落点。</p>
+        <figure class="work__tl work__tl--dual">
+          <div class="frame frame--f2">
+            <span class="tag">成片 / <b>FRAME 01</b></span>
+            <img src="videos/poster_%E6%B5%B7%E8%B1%B9.jpg" alt="《海豹》成片画面一" loading="lazy">
+          </div>
+          <div class="frame frame--f2">
+            <span class="tag">成片 / <b>FRAME 02</b></span>
+            <img src="frames/%E6%B5%B7%E8%B1%B9_02.jpg" alt="《海豹》成片画面二" loading="lazy">
+          </div>
+          <figcaption class="cap" style="grid-column:1/-1"><span>Cut Frames · Dual Set</span><span>1080 PX</span></figcaption>
+        </figure>
+        </div>
+      </section>
+</main>
+
+<footer class="contact wrap">
+  <p class="kicker"><i></i>Contact</p>
+  <h2>李旭飞 · 联系</h2>
+  <dl class="contact__grid">
+    <div><dt>手机</dt><dd>13281547013</dd></div>
+    <div><dt>邮箱</dt><dd><a href="mailto:671644762@qq.com">671644762@qq.com</a></dd></div>
+  </dl>
+  <div class="foot">
+    <span>李旭飞 · 漫剧剪辑师 · 作品集</span>
+    <span>2026</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var vids = [].slice.call(document.querySelectorAll('video'));
+  vids.forEach(function(v){
+    v.addEventListener('play', function(){
+      vids.forEach(function(o){ if(o!==v) o.pause(); });
+    });
+  });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+    },{rootMargin:'0px 0px -10% 0px', threshold:0.06});
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  } else {
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
